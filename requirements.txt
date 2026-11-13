@@ -1,0 +1,7 @@
+# Optional, only needed for QR code / install card image generation.
+# Bootstrap tries to install these into <root>/vendor automatically.
+qrcode[pil]>=7.4
+# Optional, only needed for pushing the profile to a connected iPhone.
+# Prefer a Python >= 3.10 environment:
+#   pip install --only-binary :all: pymobiledevice3
+# pymobiledevice3>=4.0

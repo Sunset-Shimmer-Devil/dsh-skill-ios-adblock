@@ -1,0 +1,11 @@
+# runtime data created by bootstrap / supervisor (never commit)
+bin/
+vendor/
+logs/
+state/
+profiles/
+adguard/
+config.json
+*.pyc
+__pycache__/
+.DS_Store

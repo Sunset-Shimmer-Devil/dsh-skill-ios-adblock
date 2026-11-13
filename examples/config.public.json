@@ -1,0 +1,7 @@
+{
+  "root": "/Users/YOU/Library/Application Support/ios-adblock",
+  "mode": "public",
+  "profile_id": "local.ios-adblock.dns",
+  "profile_name": "iOS 去广告 DNS",
+  "doh_url": "https://dns.adguard-dns.com/dns-query"
+}

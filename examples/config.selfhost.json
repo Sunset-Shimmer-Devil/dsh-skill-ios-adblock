@@ -1,0 +1,16 @@
+{
+  "root": "/Users/YOU/Library/Application Support/ios-adblock",
+  "mode": "selfhost",
+  "profile_id": "local.ios-adblock.dns",
+  "profile_name": "iOS 去广告 DNS",
+  "launchagent_label": "local.ios-adblock",
+  "ports": {
+    "adguard_dns": 5353,
+    "adguard_web": 3000,
+    "bridge": 8053
+  },
+  "upstreams": ["223.5.5.5", "119.29.29.29"],
+  "doh_url": "https://<random-words>.trycloudflare.com/dns-query",
+  "tunnel_url_override": null,
+  "pymobiledevice3_python": null
+}
