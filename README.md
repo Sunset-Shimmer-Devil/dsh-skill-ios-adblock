@@ -92,7 +92,7 @@ cp -R dsh-skill-ios-adblock "$HOME/Library/Application Support/dsh-desktop/harne
 ### 方式二：直接运行（不经过 agent）
 
 ```bash
-git clone https://github.com/15394448222-ctrl/dsh-skill-ios-adblock.git
+git clone https://github.com/Sunset-Shimmer-Devil/dsh-skill-ios-adblock.git
 cd dsh-skill-ios-adblock
 
 # 自建模式：一键安装（默认装到 ~/Library/Application Support/ios-adblock）
